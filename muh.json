@@ -1,11 +1,6 @@
 {
- "Source": "rbxoffsets",
  "Roblox Version": "version-c1f9d027352b4852",
  "Client Version": "0.751.0.7511602",
- "Client": "RobloxPlayerBeta.exe (Windows x86_64)",
- "Dumper Version": "exoffs",
- "Dumped With": "rbxoffsets",
- "Dumped At": "01:03 19/12/2026 (GMT)",
  "Total Offsets": 1521,
  "Primary List": 1521,
  "Method": {
