@@ -1,23 +1,23 @@
 {
-    "Roblox Version": "version-c1f9d027352b4852",
-    "Total Offsets": 501,
-    "Total FFlags": 15540,
-    "Validated Ok": 501,
+    "Roblox Version": "version-dad5a61e875c45b3",
+    "Total Offsets": 500,
+    "Total FFlags": 15547,
+    "Validated Ok": 500,
     "Validated Missing": 12,
     "Offsets": {
         "FakeDataModel": {
             "RealDataModel": 504,
-            "Pointer": 155243344
+            "Pointer": 155251728
         },
         "TaskScheduler": {
-            "Pointer": 154786280,
+            "Pointer": 154794632,
             "JobStart": 200,
             "JobEnd": 208,
             "JobName": 24,
             "MaxFPS": 176
         },
         "VisualEngine": {
-            "Pointer": 149452920,
+            "Pointer": 149461240,
             "Dimensions": 2832,
             "ViewMatrix": 432,
             "RenderView": 3152,
@@ -58,6 +58,10 @@
             "ToRenderView3": 40,
             "PrimitiveCount": 1120
         },
+        "RunService": {
+            "HeartbeatTask": 216,
+            "HeartbeatFPS": 200
+        },
         "RenderJob": {
             "RenderView": 480,
             "FakeDataModel": 56,
@@ -72,7 +76,12 @@
         "World": {
             "Gravity": 664,
             "worldStepsPerSec": 2296,
-            "FallenPartsDestroyHeight": 652
+            "FallenPartsDestroyHeight": 652,
+            "AirProperties": 688
+        },
+        "AirProperties": {
+            "AirDensity": 24,
+            "GlobalWind": 60
         },
         "Terrain": {
             "GrassLength": 536,
@@ -119,7 +128,7 @@
         "SpawnLocation": {
             "AllowTeamChangeOnTouch": 472,
             "Enabled": 372,
-            "Neutral": 474,
+            "Neutral": 292,
             "ForcefieldDuration": 464,
             "TeamColor": 468
         },
@@ -271,7 +280,7 @@
         "BasePart": {
             "Primitive": 376,
             "Transparency": 280,
-            "Color3": 18,
+            "Color3": 284,
             "Shape": 448,
             "Massless": 290,
             "CastShadow": 288,
@@ -286,15 +295,15 @@
             "Owner": 544,
             "Size": 452,
             "Rotation": 176,
-            "Flags": 81,
+            "Flags": 446,
             "Material": 598,
             "AssemblyLinearVelocity": 224,
             "AssemblyAngularVelocity": 236,
             "CFrame": 176
         },
         "PrimitiveFlags": {
-            "Anchored": 64,
-            "CanCollide": 4,
+            "Anchored": 1,
+            "CanCollide": 2,
             "CanTouch": 16,
             "CanQuery": 32
         },
@@ -327,9 +336,9 @@
             "AssetId": 784
         },
         "MouseService": {
-            "InputObject": 256,
-            "InputObject2": 272,
-            "MousePosition": 236
+            "InputObject": 216,
+            "InputObject2": 232,
+            "MousePosition": 188
         },
         "PlayerMouse": {
             "Workspace": 312,
@@ -339,7 +348,7 @@
             "ScreenGui_Enabled": 1028,
             "Position": 680,
             "Size": 712,
-            "Visible": 2087,
+            "Visible": 837,
             "Image": 1648,
             "Text": 2616,
             "RichText": 2000,
@@ -404,9 +413,9 @@
             "MoonTextureId": 176,
             "SkyboxOrientation": 544,
             "StarCount": 560,
-            "ShaderSetup": 31299120,
-            "DrawCube": 31409248,
-            "DrawAdv": 31452384
+            "ShaderSetup": 75136752,
+            "DrawCube": 31300832,
+            "DrawAdv": 31410960
         },
         "Atmosphere": {
             "Density": 184,
@@ -511,7 +520,7 @@
         },
         "LuaVM": {
             "SetGC": 8,
-            "collectgarbage": 35267328
+            "collectgarbage": 35268960
         },
         "TString": {
             "len": 20,
@@ -519,7 +528,7 @@
             "hash": 16
         },
         "Luau": {
-            "NumberType": 3,
+            "NumberType": 8,
             "StringType": 5,
             "TableType": 6,
             "BoolType": 1,
@@ -529,31 +538,21 @@
             "TValueTag": 12,
             "NodeKey": 16,
             "NodeKeyTag": 28,
-            "TableLsizenode": 4,
-            "TableNode": 32,
+            "TableLsizenode": 8,
+            "TableNode": 40,
             "NodeSize": 32
         },
         "lua_State": {
-            "global": 120,
-            "top": 72,
-            "base": 80,
-            "ci": 128
+            "global": 168,
+            "top": 32,
+            "base": 40,
+            "ci": 176
         },
         "global_State": {
-            "mainthread": 1032
-        },
-        "lua_Page": {
-            "listnext": 8,
-            "pageSize": 32,
-            "blockSize": 36,
-            "data": 64
+            "mainthread": 1256
         },
         "Closure": {
-            "isC": 4,
-            "proto": 16
-        },
-        "Proto": {
-            "source": 80
+            "isC": 4
         },
         "MeshContentProvider": {
             "LRUHolder": 192
@@ -567,10 +566,10 @@
         "LRUNode": {
             "Next": 0,
             "AssetID": 16,
-            "CachedItem": 64
+            "CachedItem": 56
         },
         "CachedItem": {
-            "FileMeshData": 64
+            "FileMeshData": 40
         },
         "FileMeshData": {
             "AABBMin": 384,
@@ -579,23 +578,23 @@
             "VerticesEnd": 8,
             "Faces": 48,
             "FacesEnd": 56,
-            "VertexStride": 32,
+            "VertexStride": 40,
             "FaceStride": 12
         },
         "Raycast": {
-            "RaycastBoundDesc": 145561136,
-            "RaycastDescriptorRva": 145561136,
+            "RaycastBoundDesc": 145569456,
+            "RaycastDescriptorRva": 145569456,
             "RaycastBoundFn": 176,
-            "RaycastBoundFnRva": 11011760
+            "RaycastBoundFnRva": 11011888
         },
         "WorldRoot": {
-            "RaycastBoundDesc": 145561136,
-            "RaycastDescriptorRva": 145561136,
+            "RaycastBoundDesc": 145569456,
+            "RaycastDescriptorRva": 145569456,
             "RaycastBoundFn": 176,
-            "RaycastBoundFnRva": 11011760
+            "RaycastBoundFnRva": 11011888
         },
         "FastClusterEntity": {
-            "VTableRva": 123831488,
+            "VTableRva": 123839920,
             "ContextPtr": 8,
             "RenderQueueId": 16,
             "AlphaByte": 20,
@@ -609,7 +608,7 @@
             "BBoxMaxX": 164,
             "BBoxMaxY": 168,
             "BBoxMaxZ": 172,
-            "MeshVTableRva": 123416664
+            "MeshVTableRva": 123425096
         },
         "TechniqueArray": {
             "BeginOffset": 0,
@@ -633,50 +632,50 @@
             "MaterialParam": 28,
             "MaterialFlags": 32,
             "MaterialColor": 36,
-            "VTableRva": 123827288,
-            "VTableRvaSub": 123827608,
+            "VTableRva": 123836040,
+            "VTableRvaSub": 123835720,
             "Subobject": 144,
-            "BindingSubobject": 168,
+            "BindingSubobject": 312,
             "EntityBegin": 72,
             "EntityEnd": 80
         },
         "FastClusterBinding": {
-            "VTableRva": 123831264,
+            "VTableRva": 123839696,
             "Owner": 16,
             "Cluster": 96
         },
         "InstancedBinding": {
-            "VTableRva": 123822672,
-            "SpecialMeshVTableRva": 123822352,
+            "VTableRva": 123831032,
+            "SpecialMeshVTableRva": 123830392,
             "Part": 16,
             "Entity": 112
         },
         "InstancedEntity": {
-            "VTableRva": 123821928,
+            "VTableRva": 123831352,
             "MeshResource": 152,
             "Bindings": 208,
             "BindingsEnd": 216
         },
         "MeshResource": {
-            "VTableRva": 123811400
+            "VTableRva": 123820288
         },
         "GeometryD3D11": {
-            "VTableRva": 123416664
+            "VTableRva": 123425096
         },
         "DeviceD3D11Gfx": {
-            "VTableRva": 123414608,
+            "VTableRva": 123423728,
             "SwapChainDevice": 216,
             "ContextPtr": 416,
             "SwapChainPtr": 128,
             "ContextObj": 496,
-            "ContextObjVTableRva": 123415800,
+            "ContextObjVTableRva": 123424208,
             "DevicePtr": 408,
             "ContextObjToContext": 24,
             "ContextObjDrawSlot": 27
         },
         "Legacy": {
-            "FakeDataModelPointer": 155243344,
-            "VisualEnginePointer": 149452920
+            "FakeDataModelPointer": 155251728,
+            "VisualEnginePointer": 149461240
         },
         "Attribute": {
             "ToNext": 16,
